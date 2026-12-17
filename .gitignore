@@ -1,0 +1,28 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+**/src/main/resources/application-local.properties
+**/src/main/resources/application-prod.properties
+
+# Java / Maven / Gradle
+ecommerce-backend/target/
+ecommerce-backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.log
+
+# Angular / Node
+ecommerce-frontend/node_modules/
+ecommerce-frontend/dist/
+ecommerce-frontend/.angular/cache/
+npm-debug.log*
+yarn-error.log*
